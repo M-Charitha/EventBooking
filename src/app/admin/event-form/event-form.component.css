@@ -1,0 +1,10 @@
+.panel{ padding:18px; background:var(--panel); border:1px solid var(--border); border-radius:8px; }
+
+label{ display:block; margin-bottom:12px; font-size:14px; color:var(--muted); input, textarea, select{ display:block; width:100%; padding:8px 10px; border-radius:6px; border:1px solid var(--border); margin-top:6px; } }
+
+.row{ display:flex; gap:12px; label{ flex:1; } }
+
+.form-actions{ margin-top:12px; display:flex; gap:8px; }
+
+.error{ color:#b91c1c; font-size:12px; margin-top:6px; }
+ 
