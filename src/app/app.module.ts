@@ -2,7 +2,7 @@ import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { FormsModule } from '@angular/forms';
-import { HttpClientModule, HTTP_INTERCEPTORS } from '@angular/common/http';
+import { HttpClientModule, HTTP_INTERCEPTORS, HttpClientJsonpModule } from '@angular/common/http';
 import { AppComponent } from './app.component';
 import { LoginComponent } from './components/login/login.component';
 import { RegisterComponent } from './components/register/register.component';
@@ -19,7 +19,6 @@ import { AdminLoginComponent } from './admin/admin-login/admin-login.component';
 import { EventFormComponent } from './admin/event-form/event-form.component';
 import { EventListComponent } from './admin/event-list/event-list.component';
 import { EventAnalysisComponent } from './admin/eventAnalysis/eventanalysis.component';
-import { NgChartsModule } from 'ng2-charts';
 
 
 
@@ -49,8 +48,7 @@ import { NgChartsModule } from 'ng2-charts';
     AppRoutingModule,
     HttpClientModule,
     FormsModule,
-    HttpClientModule,
-    NgChartsModule,
+
    
 
   ],

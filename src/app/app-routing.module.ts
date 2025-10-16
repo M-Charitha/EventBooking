@@ -12,7 +12,7 @@ import { AdminDashboardComponent } from './admin/admin-dashboard/admin-dashboard
 import { adminGuard } from './services/admin.guard';
 import { EventListComponent } from './admin/event-list/event-list.component';
 import { EventFormComponent } from './admin/event-form/event-form.component';
-import { EventanalysisComponent } from './admin/eventAnalysis/eventanalysis.component';
+
 
  const routes: Routes = [
   { path: '', redirectTo: '/login', pathMatch: 'full' },
@@ -29,12 +29,9 @@ import { EventanalysisComponent } from './admin/eventAnalysis/eventanalysis.comp
      { path: 'events', component: EventListComponent },
      { path: 'events/new', component: EventFormComponent },
      { path: 'events/:id/edit', component: EventFormComponent },
-     { path: 'analytics', component: EventanalysisComponent }
-  ]
-  }
      { path: '**', redirectTo: '/login' } // keep this LAST
-];
-
+  ],
+  }
 @NgModule({
  imports: [RouterModule.forRoot(routes)],
  exports: [RouterModule]
